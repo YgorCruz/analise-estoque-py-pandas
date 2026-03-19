@@ -1,0 +1,269 @@
+id_movimentacao,data_movimentacao,unidade,cidade,bairro,setor,categoria_item,item,tipo_movimentacao,quantidade,unidade_medida,custo_unitario,valor_movimentacao,fornecedor,motivo_perda,responsavel,status_item,dias_para_validade,estoque_minimo,saldo_apos_movimentacao,origem_registro
+10142,01/02/2026 07:41,Matriz Centro,guaratingueta ,Centro,Estoque,Frios,Queijo mussarela,Entrada,25.16,kg,31.47,791.79,Cafe da Serra,,Bruno Pires,Regular,4,8,36.51, erp 
+10070,01/03/2026 08:04,Matriz Centro,GUARATINGUETA, centro ,Logistica,Laticinios,Manteiga sem sal,Transferencia,9.04,kg,34.69,313.6,Laticinios Serra Azul,,Aline Santos,Regular,19,6,15.35,Coletor
+10113,01/04/2026 07:10,Matriz Centro, Guaratingueta,Centro,Producao,Produtos prontos,Salgado assado,Ajuste,28.0,un,2.7,75.6,Moinho Mantiqueira,,Aline Santos,Proximo do vencimento,2,30,145.24,Coletor
+10207,01/04/2026 09:29,Loja Beira Rio,guaratingueta,Beira Rio,Producao,Insumos secos,Farinha de trigo,Consumo Producao,5.09,kg,4.65,23.67,Cafe da Serra,,Fernanda Rocha,Regular,56,35,182.89,Lancamento Manual
+10165,01/04/2026 19:50,Loja Beira Rio,GUARATINGUETA ,Beira Rio,Estoque,Insumos secos, fermento biologico ,Entrada,13.55,kg,18.44,249.86,Atacado Pao Nosso,,Diego Almeida,Regular,30,8,87.45,Planilha Importada
+10177,01/05/2026 10:35,Unidade Vila Paraiba,guaratingueta,Vila Paraiba,Padaria,Produtos prontos,Pao frances,Venda,119.0,un,0.5,59.5,EMBALAGENS GUARA PACK,,Carla Mendes,Vencido,0,150,403.97,ERP
+10032,01/05/2026 11:01,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Pereciveis,Ovos,Perda,21.0,un,0.82,17.22,Atacado Pao Nosso,Quebra no manuseio,Marcos Lima,Vencido,-1,180,611.47,Lancamento Manual
+10186,01/05/2026 18:06,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Pao frances,Entrada,106.0,un,0.49,51.94,Moinho Mantiqueira,,Carla Mendes,Vencido,0,150,509.97,ERP
+10211,02/01/2026 09:11,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Logistica,Insumos secos,Acucar refinado,Transferencia,5.85,kg,4.51,26.38,Distribuidora Vale Sul,,Diego Almeida,Regular,79,22,76.18,Coletor
+10175,02/01/2026 12:20,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Presunto cozido,Consumo Producao,9.12,kg,27.83,253.81,Distribuidora Vale Sul,,Aline Santos,Abaixo do minimo,6,7,4.98,Lancamento Manual
+10229,02/01/2026 15:40,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Produtos prontos,Bolo de chocolate,Perda,52.0,un,18.05,938.6,Embalagens Guara Pack,Erro de producao,Diego Almeida,Vencido,-1,8,174.14,ERP
+10152,02/02/2026 07:35,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Acucar refinado,Consumo Producao,3.44,kg,4.18,14.38,Cafe da Serra,, diego almeida ,Regular,35,22,49.85,Lancamento Manual
+10102,02/02/2026 16:15,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Insumos secos,Acucar refinado,Consumo Producao,3.43,kg,4.19,14.37,Distribuidora Vale Sul,,Marcos Lima,Regular,60,22,82.03,ERP
+10099,02/03/2026 10:44,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Ajuste,4.21,kg,34.47,145.12,Embalagens Guara Pack,,Aline Santos,Abaixo do minimo,16,6,0.0,ERP
+10146,02/03/2026 19:17,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Sonho recheado,Venda,98.0,un,3.26,319.48,Laticinios Serra Azul,,Fernanda Rocha,Vencido,0,24,179.52,Planilha Importada
+10258,02/04/2026 08:33,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Insumos secos,Farinha de trigo,Consumo Producao,4.9,kg,4.56,22.34,Cafe da Serra,,Fernanda Rocha,Regular,88,35,156.56,ERP
+10176,02/04/2026 09:15,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Insumos secos, farinha de trigo ,Transferencia,4.28,kg,5.08,21.74,Embalagens Guara Pack,,Aline Santos,Regular,56,35,122.34,ERP
+10068,02/04/2026 09:42,Matriz Centro,Guaratingueta,Centro,Estoque,Frios,Queijo  mussarela,Consumo Producao,6.97,kg,31.6,220.25,Moinho Mantiqueira,,Aline Santos,Regular,11,8,11.35,Lancamento Manual
+10240,02/04/2026 11:09,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Pao frances,Entrada,177.0,un,0.49,86.73,Moinho Mantiqueira,,Diego Almeida,Proximo do vencimento,1,150,704.97,ERP
+10020,02/05/2026 11:58,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Loja,Bebidas,Cafe coado,Venda,90.69,un,1.34,142.08,Laticinios Serra Azul,,Diego Almeida,Vencido,0,18,0.0,Coletor
+10110,02/05/2026 12:17,Unidade Vila Paraiba,GUARATINGUETA,Vila Paraiba,Logistica,Pereciveis,Ovos,Transferencia,44.0,un,0.84,36.96,Embalagens Guara Pack,,Diego Almeida,Regular,5,180,567.47,ERP
+10111,02/05/2026 15:52,Matriz Centro,Guaratingueta,Centro,Producao,Pereciveis,Ovos,Consumo Producao,169.0,un,0.85,143.65,Distribuidora Vale Sul,,Diego Almeida,Regular,13,180,321.8,Coletor
+10215,02/05/2026 18:04,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Frios,Queijo mussarela,Consumo Producao,9.3,kg,34.68,322.52,Embalagens Guara Pack,,Marcos Lima,Regular,4,8,16.56,Coletor
+10108,02/05/2026 19:31,Loja Beira Rio,Guaratingueta,Beira Rio,Padaria,Produtos prontos,Pao frances,Venda,113.0,un,0.48,54.24,Cafe da Serra,,Fernanda Rocha,Vencido,0,150,632.78,Lancamento Manual
+10051,03/01/2026 11:46,Unidade Vila Paraiba,GUARATINGUETA,Vila Paraiba,Confeitaria,Laticinios,Leite integral,Consumo Producao,12.14,l,4.35,52.81,Cafe da Serra,,Marcos Lima,Regular,8,26,93.45,Lancamento Manual
+10198,03/02/2026 10:06,Matriz Centro,Guaratingueta,Centro,Loja,Embalagens,Caixa para bolo,Perda,21.0,un,1.26,26.46,Embalagens Guara Pack,Sobra sem aproveitamento,Carla  Mendes,Proximo do vencimento,3,70,134.02,Coletor
+10150,03/02/2026 14:01,Loja Beira Rio,Guaratingueta,Beira Rio,Loja,Produtos prontos,Salgado assado,Perda,49.0,un,2.63,128.87,Atacado Pao Nosso,Armazenamento inadequado,Fernanda Rocha,Vencido,-1,30,207.41,Coletor
+10025,03/03/2026 20:11,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Insumos secos,Farinha de trigo,Ajuste,4.37,kg,5.16,22.55,Cafe da Serra,,Diego Almeida,Regular,28,35,175.48,Lancamento Manual
+10168,03/04/2026 20:01,Matriz Centro, guaratingueta ,Centro,Logistica,Insumos secos,Acucar refinado,Transferencia,9.4,kg,4.76,44.74,Cafe da Serra,,Marcos Lima,Regular,31,22,96.16,Lancamento Manual
+10116,03/05/2026 13:58,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Farinha de trigo,Consumo Producao,8.77,kg,5.22,45.78,Distribuidora Vale Sul,,Aline Santos,Regular,72,35,115.03,Lancamento Manual
+10036,04/01/2026 19:47,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Confeitaria,Chocolate em po,Perda,1.25,kg,17.41,21.76,Cafe da Serra,Validade vencida,Marcos Lima,Proximo do vencimento,3,10,23.11,ERP
+10213,04/02/2026 06:14,Matriz Centro,Guaratingueta,Centro,Estoque,Bebidas,Cafe em grao,Entrada,38.62,kg,24.7,953.91,Distribuidora Vale Sul,,Marcos  Lima,Regular,59,5,75.95, lancamento manual 
+10184,04/02/2026 08:47,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Farinha de trigo,Entrada,44.66,kg,5.18,231.34,Frios Aparecida,,Bruno Pires,Regular,74,35,159.69,Lancamento Manual
+10054,04/02/2026 14:02,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Acucar refinado,Perda,7.47,kg,4.68,34.96,Moinho Mantiqueira,Validade vencida,Diego Almeida,Regular,4,22,43.37,Lancamento Manual
+10167,04/02/2026 16:32,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Produtos prontos,Bolo de chocolate,Perda,3.0,un,18.55,166.95,Distribuidora Vale Sul,,Aline Santos,Abaixo do minimo,1,8,0.0,Lancamento Manual
+10021,04/03/2026 06:52,Loja Beira Rio,Guaratingueta,BEIRA RIO,Estoque,Bebidas, cafe em grao ,Ajuste,2.7,kg,24.91,67.26,Laticinios Serra Azul,,Fernanda Rocha,Regular,59,5,15.11,Lancamento Manual
+10248,04/03/2026 16:03,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Farinha de trigo,Consumo Producao,13.17,kg,4.54,59.79,Laticinios Serra Azul,,Aline Santos,Regular,73,35,139.95, erp 
+10066,04/05/2026 05:39,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Fermento biologico,Entrada,30.95,kg,18.55,574.12,Frios Aparecida,,Marcos Lima,Regular,14,8,98.26,ERP
+10124,04/05/2026 08:53,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Bebidas,Cafe coado,Entrada,146.0,un,1.52,221.92,,,Aline Santos,Vencido,0,18,188.25,ERP
+10216,04/05/2026 15:59,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Padaria,Produtos prontos,Pao frances,Venda,78.0,un,0.54,42.12,Moinho Mantiqueira,,Marcos Lima,Proximo do vencimento,1,150,407.97,Planilha Importada
+10164,05/01/2026 06:20,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Bebidas,Cafe em grao,Entrada,13.75,kg,24.74,340.17,Moinho Mantiqueira,,Fernanda Rocha,Regular,25,5,25.19,Lancamento Manual
+10221,05/01/2026 08:45,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Laticinios,Manteiga sem sal,Consumo Producao,7.56,kg,32.12,242.83,Frios Aparecida,,Diego Almeida,Abaixo do minimo,18,6,0.0,ERP
+10197,05/01/2026 09:23,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.47,803.62,Laticinios Serra Azul,,Bruno Pires,Abaixo do minimo,2,8,0.0,Planilha Importada
+10075,05/01/2026 09:28,Loja Beira Rio,Guaratingueta,Beira Rio,ESTOQUE,Produtos prontos,Pao frances, entrada ,214.0,un,0.54,115.56,Laticinios Serra Azul,,Diego Almeida,Proximo do vencimento,1,150,745.78,Coletor
+10023,05/01/2026 16:33,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Insumos secos,Acucar refinado,Entrada,14.46,kg,4.17,54.0,Distribuidora Vale Sul,,Bruno Pires,Regular,69,22,85.46,Coletor
+10018,05/01/2026 16:35,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos, bolo de chocolate ,Entrada,199.0,un,17.25,3432.75,Laticinios Serra Azul,,Carla Mendes,Proximo do vencimento,2,8,226.14, coletor 
+10143,05/01/2026 21:00,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Acucar refinado,Consumo Producao,4.7,kg,4.69,22.04,Moinho  Mantiqueira,,Diego Almeida,Regular,66,22,38.67,Lancamento Manual
+10065,05/02/2026 16:49,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Consumo Producao,13.16,kg,32.21,423.88,Moinho Mantiqueira,,Aline Santos,Regular,12,6,6.98,Lancamento Manual
+10192,05/03/2026 09:41,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Pereciveis,Ovos,Consumo Producao,158.0,un,0.89,140.62,Atacado Pao Nosso,,Bruno Pires,Regular,6,180,272.47, coletor 
+10188,05/03/2026 13:19,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Laticinios,Leite integral,Consumo Producao,6.34,l,4.56,28.91,Moinho Mantiqueira,,Diego Almeida,Proximo do vencimento,2,26,66.76,ERP
+10046,05/03/2026 19:25,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Fermento biologico,ENTRADA,28.57,kg,20.25,578.54,Moinho Mantiqueira,,Carla Mendes,Regular,45,8,67.31,ERP
+10133,05/05/2026 09:44,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Perda,3.0,kg,32.86,116.0,Atacado Pao Nosso,Erro de producao,Bruno Pires,Vencido,0,6,0.0,ERP
+10069,05/05/2026 10:37,Matriz Centro,Guaratingueta,Centro,PADARIA,Produtos prontos,Pao frances,Perda,54.0,un,0.48,25.92,Frios Aparecida,,Aline Santos,Proximo do vencimento,1,150,348.09,ERP
+10034,05/05/2026 11:47,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Frios,Queijo mussarela,Entrada,24.97,kg,32.2,804.03,Cafe da Serra,,Aline Santos,Proximo do vencimento,3,8,64.61,Planilha Importada
+10056,06/02/2026 12:21,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Embalagens,Embalagem para salgado,Ajuste,32.0,un,0.44,14.08,Laticinios Serra Azul,,Marcos Lima,Regular,214,120,444.52,ERP
+10241,06/02/2026 16:12,Matriz Centro,Guaratingueta,Centro,Estoque,Produtos prontos,Pao frances,Entrada,151.0,un,0.5,75.5,Atacado Pao Nosso,,Marcos Lima,Proximo do vencimento,1,150,398.09,Lancamento Manual
+10096,06/03/2026 12:07,Matriz Centro,Guaratingueta,Centro,Estoque,Insumos secos,Fermento biologico,Entrada,42.52,kg,20.66,878.46,Cafe da Serra,,Bruno Pires,Regular,33,8,67.05,Lancamento Manual
+10201,06/03/2026 13:19,Matriz Centro,Guaratingueta,Centro,Estoque,Bebidas,Cafe em grao,Entrada,21.94,kg,25.54,560.35,Distribuidora Vale Sul,,Fernanda Rocha,Regular,41,5,37.33,Lancamento Manual
+10107,06/03/2026 13:40,Matriz Centro,Guaratingueta,Centro,Estoque,Confeitaria,Chocolate em po,Entrada,12.98,kg,19.78,256.74,Moinho Mantiqueira,,Carla Mendes,Regular,46,10,45.8,ERP
+10235,06/03/2026 14:01,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Insumos secos,Farinha de trigo,Transferencia,8.46,kg,4.77,40.35,Moinho Mantiqueira,, fernanda rocha ,Regular,57,35,153.12,Lancamento Manual
+10227,06/03/2026 17:03,Matriz Centro,Guaratingueta,Centro,Logistica,Laticinios,Manteiga sem sal,Transferencia,4.74,kg,33.43,158.46,Distribuidora Vale Sul,,Marcos Lima,Abaixo do minimo,15,6,3.81,Coletor
+10010,06/04/2026 08:05,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Perda,5.55,kg,32.39,179.76,Distribuidora Vale Sul,Validade vencida,Aline Santos,Regular,4,6,20.14,Coletor
+10014,06/05/2026 13:18,Loja Beira Rio,Guaratingueta,Beira Rio,Padaria,Produtos prontos,Pao frances,Venda,30.0,un,0.49,14.7,Embalagens Guara Pack,,Aline Santos,Proximo do vencimento,1,150,531.78,ERP
+10095,07/01/2026 10:57,Loja Beira Rio,Guaratingueta,Beira Rio, estoque ,Insumos secos,Farinha de trigo,Entrada,39.05,kg,4.61,180.02,Moinho Mantiqueira,,Carla Mendes,Regular,77,35,123.8,Planilha Importada
+10062,07/01/2026 21:27,Matriz Centro,Guaratingueta,Centro,Confeitaria,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.58,720.78,Frios Aparecida,,Bruno Pires,Vencido,0,8,0.0,ERP
+10228,07/02/2026 13:06,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.46,541.26, embalagens guara pack ,,Bruno Pires,Abaixo do minimo,2,8,0.0,Lancamento Manual
+10139,07/03/2026 16:45,Unidade Pedregulho,GUARATINGUETA,Pedregulho,Estoque,Pereciveis,Ovos,Consumo Producao,117.0,un,0.85,99.45,Moinho Mantiqueira,,Diego Almeida,Regular,13,180,585.72,Planilha Importada
+10086,07/04/2026 17:30,Loja Beira Rio,Guaratingueta,Beira Rio,Logistica,Pereciveis,Ovos,Transferencia,25.0,un,0.81,20.25,Moinho Mantiqueira,,Aline Santos,Regular,6,180,412.84,Coletor
+10238,07/05/2026 06:34,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Pao frances,Entrada,120.0,un,0.54,64.8,Atacado Pao Nosso,,Diego Almeida,Proximo do vencimento,1,150,527.97,Coletor
+10085,07/05/2026 08:19,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Frios,Queijo mussarela,Perda,3.39,kg,30.32,102.78,Atacado Pao Nosso,Sobra sem aproveitamento,Fernanda Rocha,Regular,5,8,43.36,ERP
+10071,07/05/2026 08:31,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Laticinios,Manteiga sem sal,Consumo Producao,9.15,kg,33.14,303.23,Frios Aparecida,,Carla Mendes,Regular,18,6,14.16,Coletor
+10196,07/05/2026 19:05,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Produtos prontos,Salgado assado,Venda,79.0,un,2.84,224.36, frios aparecida ,, bruno pires ,Proximo do vencimento,1,30,400.22,Lancamento Manual
+10173,08/02/2026 15:41,Loja Beira Rio,Guaratingueta,Beira Rio,Loja,Embalagens,Embalagem para salgado,Consumo Producao,36.0,un,0.46,16.56,Moinho Mantiqueira,,Bruno Pires,Regular,111,120,408.52,ERP
+10156,08/03/2026 07:29,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Pereciveis,Ovos,Consumo Producao,54.0,un,0.89,48.06,Cafe da Serra,,Carla Mendes,Regular,13,180,430.47, coletor 
+10083,08/03/2026 10:37,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Produtos prontos,Sonho recheado,Venda,28.0,un,3.14,89.04,Frios Aparecida,,Bruno Pires,Proximo do vencimento,2,24,277.52,ERP
+10047,08/03/2026 12:58,Matriz Centro, guaratingueta ,Centro,Estoque,Produtos prontos,Pao frances,Entrada,96.0,un,0.54,51.84,Laticinios Serra Azul,,Bruno Pires,Vencido,0,150,446.09,Coletor
+10115,08/03/2026 17:38,Matriz Centro,Guaratingueta,Centro,Confeitaria,Insumos secos,Acucar refinado,Consumo Producao,8.44,kg,4.77,40.26,Laticinios  Serra  Azul,,Diego Almeida,Regular,75,22,105.56, lancamento manual 
+10246,08/03/2026 17:44,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Laticinios,Manteiga sem sal,Perda,2.47,kg,34.96,86.35,Distribuidora Vale Sul,Erro de producao,Carla Mendes,Regular,5,6,50.82,Lancamento Manual
+10151,08/04/2026 09:42,Matriz Centro,Guaratingueta,Centro, estoque ,Pereciveis,Ovos,Consumo Producao,154.0,un,0.84,129.36,,,Marcos Lima,Abaixo do minimo,13,180,167.8,Planilha Importada
+10212,08/04/2026 10:17,Matriz Centro,Guaratingueta,Centro,Lanchonete,Produtos prontos,Salgado assado,Venda,100.74,un,2.78,316.92,Frios Aparecida,,Marcos Lima,Abaixo do minimo,1,30,0.0,Coletor
+10030,09/01/2026 07:01,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Laticinios,Leite  integral,Consumo Producao,5.23,l,4.3,22.49,Frios Aparecida,,Fernanda Rocha,Regular,7,26,96.62,Lancamento Manual
+10100,09/01/2026 08:30,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Bebidas,Cafe em grao,Venda,3.18,kg,25.35,80.61,Moinho Mantiqueira,,Aline Santos,Regular,19,5,6.78,Lancamento Manual
+10204,09/01/2026 09:58,Unidade Pedregulho,GUARATINGUETA,Pedregulho,Estoque,Produtos prontos,Bolo de chocolate,Entrada,50.0,un,18.77,938.5,Distribuidora Vale Sul,,Carla Mendes,Proximo do vencimento,2,8,50.0,Coletor
+10259,09/01/2026 13:19,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Loja,Produtos prontos,Sonho recheado,Venda,82.0,un,3.37,276.34,Laticinios Serra Azul,,Fernanda Rocha,Proximo do vencimento,2,24,160.77,ERP
+10257,09/02/2026 07:45,Loja Beira Rio, guaratingueta ,Beira Rio,Confeitaria,Laticinios,Manteiga sem sal,Consumo Producao,3.0,kg,36.14,291.65,Atacado Pao Nosso,,Marcos Lima,Abaixo do minimo,19,6,0.0, coletor 
+10061,09/02/2026 19:10,Loja Beira Rio,Guaratingueta,Beira Rio,Logistica,Frios,Queijo mussarela,Transferencia,8.3,kg,30.97,257.05,Moinho Mantiqueira,,Diego Almeida,Regular,12,8,22.79,Planilha Importada
+10109,09/03/2026 05:42,Matriz Centro,Guaratingueta,Centro,Lanchonete,Bebidas,Cafe coado,Venda,53.0,un,1.52,80.56,Embalagens Guara Pack,,Carla Mendes,Vencido,0,18,181.69,Coletor
+10028,09/04/2026 09:18,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Produtos prontos,Salgado assado,Venda,94.0,un,2.65,249.1,Atacado Pao Nosso,,Marcos Lima,Proximo do vencimento,1,30,121.41,ERP
+10078,09/04/2026 15:59,Matriz Centro,Guaratingueta,Centro,Loja,Embalagens,Embalagem para salgado,Consumo Producao,56.0,un,0.44,24.64,Embalagens Guara Pack,,Marcos Lima,Regular,105,120,139.73,Planilha Importada
+10033,09/04/2026 20:30,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Confeitaria,Chocolate em po,Consumo Producao,13.41,kg,17.72,237.63,Moinho Mantiqueira,,Diego Almeida,Regular,95,10,23.5,Coletor
+10144,09/05/2026 09:20,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Salgado assado,Entrada,147.0,un,2.89,424.83,Frios Aparecida,,Fernanda Rocha,Vencido,0,30,227.49,ERP
+10242,09/05/2026 11:02,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Sonho recheado,Venda,84.0,un,3.38,283.92,Moinho Mantiqueira,,Bruno Pires,Vencido,0,24,176.52,ERP
+10126,09/05/2026 11:49,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Loja,Embalagens,Embalagem para salgado,Consumo Producao,143.0,un,0.44,62.92,Distribuidora Vale Sul,,Bruno Pires,Regular,171,120,356.15,Lancamento Manual
+10163,10/01/2026 08:36,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Ajuste,3.0,kg,32.07,103.27,Atacado Pao Nosso,,Bruno Pires,Abaixo do minimo,17,6,0.0,ERP
+10149,10/01/2026 12:50,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.99,1655.08,Atacado Pao Nosso,,Bruno Pires,Vencido,0,8,0.0,Lancamento Manual
+10006,10/01/2026 18:46,Unidade Pedregulho,Guaratingueta,Pedregulho,Producao,Confeitaria,Chocolate em po,Ajuste,2.17,kg,19.23,41.73,Distribuidora Vale Sul,,Fernanda Rocha,Regular,41,10,43.35,ERP
+10210,10/01/2026 19:23,Unidade Pedregulho,Guaratingueta,PEDREGULHO,Loja,Produtos prontos,Salgado assado,Venda,89.0,un,2.67,237.63, atacado pao nosso ,,Carla Mendes,Proximo do vencimento,2,30,311.22,Lancamento Manual
+10125,10/02/2026 14:09,Matriz Centro,Guaratingueta,CENTRO,Loja,Bebidas,Cafe coado,Venda,78.0,un,1.48,115.44,Distribuidora Vale Sul,,Aline Santos,Proximo do vencimento,1,18,49.69,ERP
+10001,10/03/2026 08:35,Unidade Pedregulho,GUARATINGUETA,Pedregulho,Confeitaria,Laticinios,Manteiga sem sal,Ajuste,1.26,kg,36.18,45.59,Distribuidora Vale Sul,,Marcos Lima,Regular,13,6,23.31,Lancamento Manual
+10088,10/03/2026 10:23,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Farinha de trigo, ajuste ,4.0,kg,5.23,20.92,Embalagens Guara Pack,,Carla Mendes,Regular,53,35,126.62,Lancamento Manual
+10045,10/03/2026 17:55,Loja Beira Rio,Guaratingueta,Beira Rio,Logistica,Bebidas,Cafe coado,Transferencia,27.0,un,1.46,39.42,Moinho Mantiqueira,,Bruno Pires,Proximo do vencimento,1,18,47.21,Coletor
+10171,10/04/2026 11:41,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,SONHO RECHEADO, entrada ,225.0,un,3.2,720.0,Atacado Pao Nosso,,Marcos Lima,Proximo do vencimento,1,24,242.77,ERP
+10090,10/04/2026 17:09,Matriz Centro,Guaratingueta,CENTRO,Estoque,Embalagens,Embalagem para salgado,Entrada,234.0,un,0.44,102.96,Embalagens Guara Pack,,Bruno Pires,Regular,119,120,373.73,Coletor
+10000,10/05/2026 07:11,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Perda,1.66,kg,36.94,61.32,Distribuidora Vale Sul,,Marcos Lima,Regular,4,6,25.69,Coletor
+10060,10/05/2026 08:47,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Pao frances,Venda,44.0,un,0.54,23.76,Cafe da Serra,,Carla Mendes,Vencido,0,150,402.09,Coletor
+10172,10/05/2026 10:48,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Embalagens,Embalagem para salgado,Entrada,40.0,un,0.47,18.8,Cafe da Serra,,Diego Almeida,Regular,85,120,345.01,Lancamento Manual
+10093,10/05/2026 14:12,Matriz Centro,Guaratingueta,Centro,Confeitaria,Pereciveis,Ovos,Ajuste,22.0,un,0.84,18.48,Cafe da Serra,,Marcos Lima,Regular,13,180,490.8,Lancamento Manual
+10121,11/01/2026 08:28,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Pereciveis,Ovos,Consumo Producao,146.0,un,0.84,122.64,Embalagens Guara Pack,, fernanda rocha ,Regular,5,180,782.72,Lancamento Manual
+10044,11/01/2026 17:24,Matriz Centro,Guaratingueta,Centro,Estoque,Pereciveis,Ovos,Entrada,27.0,un,0.91,24.57,Frios Aparecida,,Aline Santos,Regular,8,180,512.8,ERP
+10063,11/01/2026 20:11,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Laticinios,Leite integral,Entrada,15.38,l,4.14,63.67, moinho mantiqueira ,,Aline Santos,Regular,6,26,126.62,Lancamento Manual
+10038,11/02/2026 07:12,Matriz Centro,Guaratingueta,Centro,Estoque,Insumos secos,Fermento biologico,Perda,7.86,kg,19.6,154.06,Embalagens Guara Pack,Armazenamento inadequado,Aline Santos,Proximo do vencimento,2,8,24.53,ERP
+10043,11/02/2026 17:44,Loja Beira Rio,Guaratingueta,Beira Rio,Loja,Produtos prontos,Bolo de chocolate,Venda,22.33,un,18.25,784.75,Moinho Mantiqueira,,Bruno Pires,Vencido,0,8,0.0,ERP
+10072,11/02/2026 18:13,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Frios,Presunto cozido, perda ,3.93,kg,30.01,117.94,Frios Aparecida,Erro de producao,Aline Santos,Regular,5,7,11.73,Lancamento Manual
+10222,11/03/2026 15:34,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Insumos secos,Acucar  refinado,Entrada,8.58,kg,4.5,38.61,Cafe da Serra,,Diego Almeida,Regular,120,22,84.76,Coletor
+10225,11/03/2026 17:15,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba, confeitaria ,Laticinios,Manteiga sem sal,Consumo Producao,2.38,kg,32.7,77.83,Distribuidora Vale Sul,,Marcos Lima,Regular,12,6,19.99,Lancamento Manual
+10101,11/03/2026 18:32,Matriz Centro,Guaratingueta,Centro,Confeitaria,Frios,Presunto cozido,AJUSTE,2.58,kg,30.99,79.95,Frios Aparecida,,Fernanda Rocha,Proximo do vencimento,2,7,18.23,Coletor
+10232,11/04/2026 10:17,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Bebidas,Cafe em grao,Entrada,16.84,kg,24.98,420.66,Frios Aparecida,,Marcos Lima,Regular,49,5,28.47,ERP
+10013,11/04/2026 15:37,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Bebidas,Cafe em grao,Venda,4.3,kg,25.18,108.27,Embalagens Guara Pack,,Bruno Pires,Regular,27,5,18.23,ERP
+10134,11/05/2026 11:24,Loja Beira Rio,Guaratingueta,Beira Rio,Producao,Insumos secos,Fermento biologico,Consumo Producao,11.16,kg,20.51,228.89,Embalagens Guara Pack,,Marcos Lima,Regular,19,8,78.33,Coletor
+10202,12/01/2026 10:40,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Laticinios,Leite integral,Consumo Producao,3.9,l,4.41,17.2,Embalagens Guara Pack,,Marcos Lima,Regular,10,26,62.86,ERP
+10112,12/01/2026 12:01,Loja Beira Rio,Guaratingueta,BEIRA RIO,Estoque,Confeitaria,Chocolate em po,Consumo Producao,3.99,kg,19.4,77.41,Frios Aparecida,,Fernanda Rocha,Regular,38,10,29.68,ERP
+10209,12/01/2026 19:25,Matriz Centro,Guaratingueta,Centro,Lanchonete,Laticinios,Leite integral,Consumo Producao,4.61,l,4.07,18.76,Atacado Pao Nosso,,Aline Santos,Regular,8,26,69.64,Coletor
+10064,12/02/2026 12:31,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Queijo mussarela,Entrada,23.96,kg,33.83,810.57,Laticinios Serra Azul,,Bruno Pires,Regular,6,8,46.75,ERP
+10247,12/02/2026 20:57,Matriz Centro,Guaratingueta,Centro,Estoque,Frios,Queijo mussarela,Consumo Producao,7.18,kg,33.67,260.19,Frios Aparecida,,Bruno Pires,Regular,9,8,29.33,ERP
+10217,12/03/2026 15:55,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Produtos prontos,Sonho recheado,Venda,36.0,un,3.02,108.72,Laticinios Serra Azul,,Diego Almeida,Vencido,0,24,143.52,ERP
+10052,12/03/2026 18:34,Unidade Pedregulho,Guaratingueta,Pedregulho,LOGISTICA,Bebidas,Cafe em grao,Transferencia,7.86,kg,24.14,189.74,Atacado Pao Nosso,,Marcos Lima,Regular,20,5,11.44,Planilha Importada
+10009,13/01/2026 06:56,Unidade Pedregulho,Guaratingueta,Pedregulho,Producao,Insumos secos,Fermento biologico,Consumo Producao,7.47,kg,18.44,137.75,Moinho Mantiqueira,,Marcos Lima,Regular,42,8,17.47,Lancamento Manual
+10169,13/01/2026 07:20,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Laticinios,Manteiga sem sal,Transferencia,6.91,kg,35.1,242.54,Moinho Mantiqueira,,Fernanda Rocha,Regular,12,6,7.25,ERP
+10231,13/02/2026 11:59,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Bolo de chocolate,Venda,53.0,un,18.27,1114.47,Distribuidora Vale Sul,,Fernanda Rocha,Vencido,0,8,0.0,Lancamento Manual
+10002,13/03/2026 12:32,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Fermento biologico,Perda,2.08,kg,19.81,41.2,Distribuidora Vale Sul,Quebra no manuseio,Bruno Pires,Regular,5,8,38.74,ERP
+10077,13/03/2026 18:05,Loja Beira Rio,Guaratingueta,Beira Rio,Producao,Insumos secos,Farinha de trigo,Consumo Producao,5.34,kg,4.66,24.88,Distribuidora Vale Sul,,Bruno Pires,Regular,82,35,91.17,ERP
+10106,13/03/2026 18:58,Matriz Centro,Guaratingueta,Centro,Estoque,Produtos prontos,Salgado assado,Entrada,136.0,un,2.63,357.68,Laticinios Serra Azul,,Diego Almeida,Vencido,0,30,173.24,ERP
+10244,13/04/2026 14:33,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Logistica,Confeitaria,Chocolate em po,Transferencia,9.65,kg,20.11,194.06,Laticinios Serra Azul,,Fernanda Rocha,Abaixo do minimo,114,10,0.0,Lancamento Manual
+10233,13/05/2026 07:39,Loja Beira Rio,Guaratingueta,Beira Rio,Producao,Bebidas,Cafe coado,Ajuste,24.0,un,1.4,33.6,Frios Aparecida,,Carla Mendes,Vencido,0,18,9.21,Lancamento Manual
+10187,13/05/2026 07:46,Matriz Centro, guaratingueta ,Centro,Producao,Pereciveis,Ovos,Consumo Producao,146.8,un,0.84,140.28,Laticinios Serra Azul,,Carla Mendes,Abaixo do minimo,8,180,0.0,ERP
+10226,14/01/2026 09:38,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Frios,Queijo mussarela,Consumo Producao,4.37,kg,34.21,149.5,,,Marcos Lima,Regular,7,8,60.24,ERP
+10048,14/01/2026 09:44,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos, bolo de chocolate ,Venda,3.0,un,18.67,1941.68,Moinho Mantiqueira,,Carla Mendes,Abaixo do minimo,2,8,0.0,Coletor
+10119,14/01/2026 15:09,Matriz Centro,Guaratingueta,Centro,Lanchonete,Bebidas,Cafe coado,Perda,54.0,un,1.41,76.14,Frios Aparecida,Dano no transporte,Marcos Lima,Vencido,0,18,127.69,ERP
+10155,14/02/2026 11:03,Matriz Centro,Guaratingueta,Centro,Lanchonete,Laticinios,Leite integral,Consumo Producao,11.08,l,4.33,47.98,Atacado Pao Nosso,,Fernanda  Rocha,Proximo do vencimento,3,26,74.25,ERP
+10022,14/03/2026 14:51,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Farinha de trigo,Entrada,38.51,kg,4.74,182.54,Embalagens Guara Pack,,Aline Santos,Regular,32,35,130.62,ERP
+10166,14/03/2026 17:51,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Fermento biologico,Consumo Producao,4.69,kg,17.99,84.37,Distribuidora Vale Sul,,Diego Almeida,Regular,14,8,12.78,Coletor
+10074,15/01/2026 17:09,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Laticinios,Leite integral,Consumo Producao,13.18,l,4.31,56.81,Embalagens Guara Pack,,Fernanda Rocha,Regular,8,26,113.44,ERP
+10049,15/03/2026 14:16,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Frios,Presunto cozido,Consumo Producao,12.22,kg,29.96,366.11,,,Carla Mendes,Regular,5,7,33.9,Coletor
+10154,15/04/2026 11:27,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Presunto cozido,Consumo Producao,12.28,kg,28.07,327.29,Laticinios Serra Azul,,Fernanda Rocha,Regular,8,7,14.1,Lancamento Manual
+10230,15/04/2026 12:24,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Produtos prontos,Sonho recheado,Entrada,117.0,un,3.14,367.38,Moinho Mantiqueira,,Diego Almeida,Proximo do vencimento,1,24,260.52,Coletor
+10015,15/05/2026 07:14,Matriz Centro,Guaratingueta,Centro,Loja,Embalagens,Embalagem para salgado,Consumo Producao,54.0,un,0.46,24.84,Atacado Pao Nosso,,Carla Mendes,Regular,221,120,323.73,ERP
+10234,15/05/2026 09:43,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Frios,Queijo mussarela,Perda,2.19,kg,33.17,72.64,Moinho Mantiqueira,Sobra sem aproveitamento,Bruno Pires,Regular,4,8,58.05,Coletor
+10220,15/05/2026 11:32,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Laticinios,Leite integral,Consumo Producao,5.25,l,4.15,21.79,Distribuidora Vale Sul,,Diego Almeida,Regular,10,26,84.78,Planilha Importada
+10236,15/05/2026 19:30,Unidade Vila Paraiba, guaratingueta ,Vila Paraiba,Estoque,Laticinios,Leite integral,Entrada,17.77,l,4.3,76.41,Distribuidora Vale Sul,,Bruno Pires,Proximo do vencimento,2,26,80.63,Coletor
+10131,16/01/2026 21:18,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Insumos secos,Farinha de trigo,Consumo Producao,4.37,kg,4.72,20.63,Cafe da Serra,,Fernanda Rocha,Regular,32,35,161.46,ERP
+10148,16/02/2026 09:16,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Embalagens,Embalagem para salgado,Transferencia,22.0,un,0.47,10.34,Moinho Mantiqueira,,Bruno Pires,Regular,169,120,305.01,Lancamento Manual
+10205,16/02/2026 17:45,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Confeitaria,Chocolate em po,Consumo Producao,6.38,kg,17.81,104.39,Atacado Pao Nosso,,Marcos Lima,Abaixo do minimo,103,10,8.66,ERP
+10185,16/05/2026 07:56,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Produtos prontos,Sonho recheado,Perda,44.0,un,3.06,134.64,Embalagens Guara Pack,Sobra sem aproveitamento,Aline Santos,Abaixo do minimo,1,24,1.74,COLETOR
+10094,17/01/2026 13:07,Matriz Centro,Guaratingueta, centro ,Loja,Produtos prontos,Pao frances,Perda,30.0,un,0.52,15.6,Distribuidora Vale Sul,,Fernanda Rocha,Vencido,0,150,318.09,Lancamento Manual
+10153,17/02/2026 15:56,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Bebidas,Cafe coado,Venda,67.0,un,1.41,94.47, cafe da serra ,,Bruno  Pires,Proximo do vencimento,1,18,121.25,ERP
+10058,17/03/2026 19:43,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.91,1146.24,Distribuidora Vale Sul,,Diego Almeida,Vencido,0,8,0.0,ERP
+10117,17/04/2026 10:13,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Pereciveis,Ovos,Ajuste,36.0,un,0.87,31.32,Atacado Pao Nosso,,Carla Mendes,Regular,9,180,531.47,Coletor
+10243,17/05/2026 07:31,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos,Fermento biologico,Perda,7.11,kg,19.84,141.06,Frios Aparecida,Erro de producao,Diego Almeida,Vencido,-1,8,80.34,ERP
+10120,17/05/2026 11:32,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Pereciveis,Ovos,Perda,47.0,un,0.81,38.07,Moinho Mantiqueira,Quebra no manuseio,Marcos Lima,Regular,4,180,484.47,Coletor
+10181,17/05/2026 11:50,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Pao frances,Venda,71.0,un,0.48,34.08,Moinho Mantiqueira,,Fernanda Rocha,Vencido,0,150,247.09,Planilha Importada
+10183,18/01/2026 17:44,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Farinha de trigo,Consumo Producao,5.29,kg,4.54,24.02,Distribuidora  Vale  Sul,,Bruno Pires,Regular,46,35,117.05,ERP
+10239,18/02/2026 05:34,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,CONFEITARIA,Insumos secos,Acucar refinado,Ajuste,4.78,kg,4.43,21.18,Moinho Mantiqueira,,Fernanda Rocha,Regular,38,22,79.98,Lancamento Manual
+10189,18/02/2026 09:39,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Bebidas,CAFE EM GRAO,Perda,1.81,kg,24.59,44.51,Frios Aparecida,Sobra sem aproveitamento,Aline Santos,Regular,5,5,23.38,Coletor
+10087,18/02/2026 12:13,Unidade Vila Paraiba,Guaratingueta,Vila  Paraiba,Loja,Embalagens,Caixa para bolo,Consumo Producao,67.0,un,1.24,83.08,Distribuidora Vale Sul,,Aline Santos,Regular,179,70,186.28,Coletor
+10191,18/02/2026 18:45,Loja Beira Rio,GUARATINGUETA,Beira Rio,Logistica,Laticinios,Leite integral,Transferencia,7.53,l,4.0,30.12,Embalagens Guara Pack,,Marcos Lima,Regular,6,26,90.03,ERP
+10130,18/03/2026 06:14,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Presunto cozido,Consumo Producao,7.52,kg,28.68,215.67,Atacado Pao Nosso,,Fernanda Rocha,Regular,7,7,26.38,Lancamento Manual
+10027,18/03/2026 11:14,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Confeitaria,Chocolate em po,Consumo Producao,6.55,kg,19.29,113.94,Embalagens Guara Pack,,Carla Mendes,Regular,59,10,24.36,ERP
+10097,18/04/2026 19:04,Matriz Centro,Guaratingueta,Centro,Lanchonete,Bebidas,Cafe em grao,Venda,3.12,kg,24.55,76.6,Atacado Pao Nosso,,Marcos Lima,Regular,23,5,15.39,Planilha Importada
+10195,18/05/2026 17:51,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Bebidas,Cafe coado,Venda,14.0,un,1.46,20.44,,,Aline Santos,Proximo do vencimento,1,18,33.21,Lancamento Manual
+10206,19/01/2026 05:47,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Insumos secos,Farinha de trigo,Entrada,44.53,kg,4.54,202.17,Moinho Mantiqueira,,Diego Almeida,Regular,74,35,161.58,Lancamento Manual
+10190,19/01/2026 12:26,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Laticinios,Manteiga sem sal,Consumo Producao,3.0,kg,32.91,401.6, distribuidora vale sul ,,Aline Santos,Abaixo do minimo,9,6,0.0,ERP
+10254,19/02/2026 16:35,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba, loja ,Produtos prontos,Bolo de chocolate,Venda,82.0,un,19.58,1605.56,Moinho Mantiqueira,, bruno pires ,Vencido,0,8,92.14,ERP
+10092,19/02/2026 17:28,Matriz Centro,Guaratingueta,Centro,Confeitaria,Laticinios,Manteiga sem sal,Consumo Producao,6.8,kg,35.46,241.13,Frios Aparecida,,Carla Mendes,Regular,13,6,8.55,Planilha Importada
+10057,19/04/2026 12:18,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Leite integral,Entrada,35.97,l,4.13,148.56, frios aparecida ,,Marcos Lima,Regular,8,26,99.29,Lancamento Manual
+10182,19/04/2026 16:29,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Produtos prontos,Salgado assado,Venda,67.0,un,2.75,184.25,Frios Aparecida,,Aline Santos,Vencido,0,30,312.41,Planilha Importada
+10084,19/05/2026 05:49,Matriz Centro,Guaratingueta,Centro,Estoque,Insumos secos,Acucar refinado,Entrada,30.5,kg,4.44,135.42, laticinios serra azul ,,Marcos Lima,Regular,118,22,114.0,Lancamento Manual
+10103,19/05/2026 11:41,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Bolo de chocolate,Venda,3.0,un,19.28,2275.23,Laticinios Serra Azul,,Fernanda Rocha,Abaixo do minimo,1,8,0.0,Coletor
+10223,20/01/2026 08:25,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Produtos prontos,Salgado assado,Venda,40.0,un,2.57,102.8,Distribuidora Vale Sul,,Bruno Pires,Proximo do vencimento,2,30,155.22,ERP
+10214,20/02/2026 06:16,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Padaria,Produtos prontos,Pao frances,Venda,24.0,un,0.5,12.0,Moinho Mantiqueira,,BRUNO PIRES,Proximo do vencimento,1,150,485.97,Lancamento Manual
+10249,20/02/2026 14:02,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Pereciveis,Ovos,Consumo Producao,18.0,un,0.81,14.58,Laticinios Serra Azul,,Aline Santos,Regular,7,180,254.47,Planilha Importada
+10140,20/03/2026 17:18,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Confeitaria,Chocolate em po,Entrada,11.29,kg,18.49,208.75,Laticinios Serra Azul,,Bruno Pires,Regular,60,10,31.43,ERP
+10026,20/03/2026 21:21,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Presunto cozido,Entrada,25.12,kg,29.43,689.5,Moinho Mantiqueira,,Carla Mendes,Regular,8,7,46.12,ERP
+10029,20/04/2026 14:35,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Bebidas,Cafe em grao,Venda,5.68,kg,23.05,130.92,Cafe da Serra,,Fernanda Rocha,Regular,59,5,12.55,Planilha Importada
+10179,21/01/2026 09:54,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Laticinios,Manteiga sem sal,Ajuste,2.56,kg,34.67,88.76,Laticinios  Serra  Azul,,ALINE SANTOS,Abaixo do minimo,18,6,4.69,ERP
+10105,21/01/2026 13:39,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Insumos secos, fermento biologico ,Consumo Producao,8.77,kg,19.79,173.56,Laticinios Serra Azul,,Marcos Lima,Regular,22,8,89.49,Coletor
+10219,21/03/2026 05:32,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Salgado assado,Venda,116.0,un,2.85,330.6,Frios Aparecida,,Carla Mendes,Vencido,0,30,195.22,ERP
+10170,21/03/2026 13:13,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Produtos prontos,Sonho recheado, perda ,33.0,un,3.36,110.88,Laticinios Serra Azul,Quebra no manuseio,Marcos Lima,Vencido,-1,24,45.74,Lancamento Manual
+10141,21/03/2026 16:14,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Frios,Presunto cozido,Consumo Producao,13.8,kg,29.55,407.79,Laticinios Serra Azul,,Fernanda Rocha,Regular,8,7,10.07,Lancamento Manual
+10081,21/04/2026 06:53,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Produtos prontos,Salgado assado,Entrada,86.0,un,2.61,224.46,Laticinios Serra Azul,,Fernanda Rocha,Proximo do vencimento,1,30,207.41,Lancamento Manual
+10098,21/04/2026 07:28,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Lanchonete,Bebidas,Cafe em grao,Venda,2.59,kg,24.22,62.73,Distribuidora Vale Sul,,Fernanda Rocha,Regular,23,5,9.96,Lancamento Manual
+10145,21/04/2026 20:56,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Salgado assado,Perda,14.0,un,2.84,39.76,Laticinios Serra Azul,,Bruno Pires,Vencido,0,30,131.24,Coletor
+10157,21/05/2026 13:27,Matriz Centro,Guaratingueta,Centro,Lanchonete,Bebidas,Cafe coado,Venda,55.99,un,1.47,98.49,Embalagens Guara Pack,,Carla Mendes,Vencido,0,18,0.0,Coletor
+10031,21/05/2026 18:37,Matriz Centro,Guaratingueta,Centro,Lanchonete,Laticinios,Leite integral,Consumo Producao,4.52,l,4.0,18.08,,,Bruno Pires,Regular,6,26,85.33,Lancamento Manual
+10091,22/01/2026 09:47,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Pereciveis,Ovos,Entrada,240.0,un,0.82,196.8,,,Marcos Lima,Regular,14,180,928.72,Coletor
+10079,22/01/2026 20:48,Loja Beira Rio,GUARATINGUETA,Beira Rio,Logistica,Insumos secos,Farinha de trigo,Transferencia,6.42,kg,4.58,29.4,Frios Aparecida,,Aline Santos,Regular,78,35,84.75,ERP
+10208,22/03/2026 14:14,Matriz Centro,Guaratingueta,Centro,Confeitaria,Confeitaria,Chocolate em po,Perda,3.31,kg,19.98,66.13,Distribuidora Vale Sul,Quebra no manuseio,Carla Mendes,Proximo do vencimento,1,10,68.6,ERP
+10055,22/04/2026 12:18,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Produtos prontos,Sonho recheado,Perda,55.0,un,3.2,176.0,Frios Aparecida,Armazenamento inadequado,Aline Santos,Vencido,-1,24,17.77,ERP
+10128,22/04/2026 14:44,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Insumos secos,Farinha de trigo,Consumo Producao,9.65,kg,4.55,43.91,Embalagens Guara Pack,,Carla Mendes,Regular,37,35,165.83,ERP
+10076,22/05/2026 13:58,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Laticinios,Leite integral,Consumo Producao,5.56,l,4.19,23.3,Atacado Pao Nosso,,Bruno Pires,Regular,5,26,87.89,Planilha Importada
+10016,22/05/2026 20:44,Matriz Centro,Guaratingueta,Centro,Producao,Pereciveis,Ovos,Perda,7.0,un,0.82,5.09,Embalagens Guara Pack,Validade vencida,Bruno Pires,Regular,4,180,485.8,Lancamento Manual
+10256,23/01/2026 18:09,Matriz Centro,Guaratingueta,Centro, estoque ,Embalagens,Caixa para bolo,Consumo Producao,158.52,un,1.23,216.48,Laticinios Serra Azul,,Diego Almeida,Abaixo do minimo,80,70,0.0,ERP
+10017,23/01/2026 19:30,Loja Beira Rio,Guaratingueta,Beira Rio,Logistica,Laticinios,Leite integral,Transferencia,3.38,l,4.03,13.62,Frios Aparecida,,Fernanda Rocha,Proximo do vencimento,2,26,63.32,Coletor
+10024,23/03/2026 05:59,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Sonho recheado,Ajuste,10.0,un,3.03,30.3,Distribuidora Vale Sul,,Diego Almeida,Proximo do vencimento,1,24,72.77,ERP
+10252,23/03/2026 08:10,Unidade Vila Paraiba,Guaratingueta,Vila  Paraiba,Estoque,Insumos secos,Fermento biologico,Perda,4.19,kg,18.3,76.68,Atacado Pao Nosso,Dano no transporte,Aline Santos,Regular,4,8,33.92,ERP
+10082,23/03/2026 14:13,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Laticinios,Leite integral,Ajuste,1.73,l,4.05,7.01,Cafe da Serra,,Carla Mendes,Regular,4,26,97.56,Coletor
+10114,23/04/2026 08:21,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Bebidas,Cafe em grao,Venda,3.48,kg,24.24,84.36,Embalagens Guara Pack,,Carla Mendes,Regular,35,5,11.63,Coletor
+10122,23/05/2026 15:37,Loja Beira Rio,Guaratingueta,Beira Rio,Logistica,Embalagens,Caixa para bolo,Transferencia,26.0,un,1.23,31.98,Embalagens Guara Pack,,Fernanda Rocha,Regular,158,70,209.44,Coletor
+10073,24/01/2026 11:27,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Manteiga sem sal,Consumo Producao,4.14,kg,32.98,136.54,Distribuidora Vale Sul,,Fernanda Rocha,Abaixo do minimo,19,6,2.84,Lancamento  Manual
+10132,24/01/2026 11:46,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Pereciveis,Ovos,Consumo Producao,80.0,un,0.87,69.6,,,Fernanda Rocha,Regular,4,180,702.72,Lancamento Manual
+10089,24/01/2026 17:05,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Laticinios,Leite integral,Consumo Producao,14.79,l,4.21,62.27,Distribuidora Vale Sul,,Carla Mendes,Regular,6,26,73.1,ERP
+10160,24/02/2026 21:18,Loja Beira Rio,Guaratingueta,Beira Rio,Loja,Produtos prontos,Sonho recheado,Perda,16.0,un,3.03,48.48,Embalagens Guara Pack,Quebra no manuseio,Diego Almeida,Proximo do vencimento,1,24,78.74,Lancamento Manual
+10245,24/03/2026 12:42,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Laticinios,Manteiga sem sal,Entrada,33.3,kg,35.24,1173.49,Laticinios Serra Azul,,Carla Mendes,Regular,18,6,53.29,ERP
+10174,24/03/2026 13:46,Matriz Centro,Guaratingueta,Centro,Estoque,Pereciveis, ovos ,Consumo Producao,63.0,un,0.88,55.44,Moinho Mantiqueira,,Bruno Pires,Abaixo do minimo,6,180,83.8,ERP
+10203,24/03/2026 19:14,Loja Beira Rio,Guaratingueta,BEIRA RIO,Estoque,Insumos secos,Farinha de trigo,Entrada,28.29,kg,4.82,136.36,Distribuidora Vale Sul,,Carla Mendes,Regular,38,35,187.98,Planilha Importada
+10193,24/04/2026 12:22,Unidade Pedregulho,Guaratingueta,Pedregulho,ESTOQUE,Produtos prontos,Salgado assado,Entrada,225.0,un,2.69,605.25,Laticinios Serra Azul,,Aline Santos,Vencido,0,30,479.22,ERP
+10053,24/04/2026 15:50,Unidade Pedregulho,Guaratingueta,Pedregulho,Lanchonete,Frios,Queijo mussarela,Consumo Producao,3.49,kg,30.28,105.68,Distribuidora Vale Sul,,Marcos Lima,Regular,8,8,25.86,ERP
+10040,25/01/2026 07:57,Matriz Centro,Guaratingueta, centro ,Lanchonete,Bebidas,Cafe coado,Venda,65.0,un,1.42,92.3,Laticinios Serra Azul,,Carla Mendes,Vencido,0,18,234.69,Coletor
+10041,25/01/2026 12:20,Matriz Centro,Guaratingueta,Centro,Confeitaria,Produtos prontos,Bolo de chocolate,Venda,30.64,un,17.78,568.96,Laticinios Serra Azul,,Diego Almeida,Abaixo do minimo,3,8,0.0,Coletor
+10123,25/02/2026 08:53,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Confeitaria,Chocolate em po,Consumo Producao,3.08,kg,17.6,54.21,Frios Aparecida,,Aline Santos,Regular,81,10,26.6,ERP
+10008,25/02/2026 20:35,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Laticinios,Manteiga sem sal,Consumo Producao,3.42,kg,36.87,126.1,Embalagens Guara Pack,,Fernanda Rocha,Regular,10,6,22.37,Lancamento Manual
+10162,25/03/2026 07:03,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Confeitaria,Chocolate em po, consumo producao ,8.07,kg,19.16,154.62,Distribuidora Vale Sul,,Aline Santos,Regular,67,10,15.04,ERP
+10255,25/05/2026 16:22,Matriz Centro,Guaratingueta,Centro,Lanchonete,Frios,Queijo mussarela,Consumo Producao,3.84,kg,33.81,129.83,Distribuidora Vale Sul,,Aline Santos,Regular,4,8,25.49,ERP
+10012,26/01/2026 15:02,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Embalagens,Embalagem para salgado,Consumo Producao,95.0,un,0.45,42.75,Cafe da Serra,,Marcos Lima,Regular,158,120,327.01,ERP
+10067,26/01/2026 20:16,Loja Beira Rio,Guaratingueta,Beira Rio,Producao,Embalagens,Caixa para bolo,Ajuste,14.0,un,1.29,18.06,Embalagens Guara Pack,,Carla Mendes,Regular,106,70,235.44,Lancamento Manual
+10104,26/02/2026 16:57,Matriz Centro,Guaratingueta,Centro,Lanchonete,Produtos prontos,Salgado assado,Venda,11.0,un,2.78,30.58,Atacado Pao Nosso,,Fernanda Rocha,Proximo do vencimento,1,30,37.24,Coletor
+10218,26/02/2026 18:07,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Frios,Presunto  cozido,Entrada,41.75,kg,28.4,1185.7,Cafe da Serra,,Diego Almeida,Regular,10,7,53.48,Coletor
+10127,26/04/2026 09:19,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Produtos prontos,Salgado assado,Entrada,49.0,un,2.75,134.75,Embalagens Guara Pack,,Carla Mendes,Vencido,0,30,256.41,Coletor
+10200,26/04/2026 18:59,Matriz Centro,Guaratingueta,Centro,Estoque,Insumos secos,Acucar refinado,Consumo Producao,13.03,kg,4.16,54.2,Laticinios Serra Azul,,Marcos Lima,Regular,116,22,83.13,ERP
+10118,26/05/2026 14:25,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Queijo mussarela,Entrada,13.17,kg,30.98,408.01,Moinho Mantiqueira,,Marcos Lima,Regular,5,8,56.53,ERP
+10059,26/05/2026 18:00,Matriz Centro,Guaratingueta,Centro,Loja,Embalagens,Embalagem para salgado,Consumo Producao,106.0,un,0.48,50.88,Frios Aparecida,,FERNANDA ROCHA,Regular,129,120,195.73,Coletor
+10019,26/05/2026 19:59,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Confeitaria,Chocolate em po,Transferencia,6.44,kg,19.15,123.33,Moinho Mantiqueira,,Carla Mendes,Regular,32,10,36.91,Planilha Importada
+10253,27/01/2026 14:45,Matriz Centro,Guaratingueta,Centro,Lanchonete,Bebidas,Cafe em grao,Venda,3.94,kg,23.87,94.05,Laticinios Serra Azul,,Diego Almeida,Regular,46,5,72.01,Lancamento Manual
+10161,27/02/2026 14:10,Loja Beira Rio,Guaratingueta,Beira Rio, logistica ,Insumos secos,Fermento biologico,Transferencia,4.43,kg,19.11,84.66,Embalagens Guara Pack,,Marcos Lima,Regular,40,8,73.9,Lancamento Manual
+10080,27/02/2026 15:01,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Produtos prontos,Sonho recheado,Entrada,198.0,un,3.09,611.82,Cafe da Serra,,Bruno Pires,Proximo do vencimento,2,24,305.52,Planilha Importada
+10005,27/03/2026 07:15,Unidade Pedregulho,Guaratingueta,Pedregulho,Confeitaria,Produtos prontos,Bolo de chocolate,Venda,27.89,un,18.43,1308.53,,,Bruno Pires,Abaixo do minimo,2,8,0.0,ERP
+10003,27/03/2026 16:26,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Insumos secos,Acucar refinado,Consumo  Producao,11.99,kg,4.6,55.15,Cafe da Serra,,Carla Mendes,Regular,69,22,57.03,ERP
+10224,27/04/2026 16:23,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Pereciveis,Ovos,Consumo Producao,158.0,un,0.84,132.72,,, marcos lima ,Regular,4,180,427.72,Planilha Importada
+10007,27/04/2026 17:11,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Insumos secos,Acucar refinado,Entrada,13.97,kg,4.47,62.45,Atacado Pao Nosso,,Carla Mendes,Regular,72,22,71.0,ERP
+10037,27/04/2026 19:11,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Salgado assado,Perda,29.0,un,2.62,75.98,Atacado Pao Nosso,Armazenamento inadequado,Marcos Lima,Vencido,-1,30,48.24,ERP
+10159,27/05/2026 07:54,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Produtos prontos,Salgado assado,Entrada,172.0,un,2.8,481.6,Laticinios Serra Azul,,Marcos Lima,Vencido,0,30,379.41,Coletor
+10138,28/01/2026 09:18,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba, loja ,Produtos prontos,Pao frances,Venda,112.0,un,0.48,53.76,Laticinios Serra Azul,,Bruno Pires,Proximo do vencimento,1,150,522.97,Planilha Importada
+10251,28/02/2026 12:25,Matriz Centro,Guaratingueta,Centro,Loja,Produtos prontos,Bolo de chocolate,Venda,3.0,un,17.94,1004.64,Moinho Mantiqueira,,Marcos Lima,Abaixo do minimo,3,8,0.0,Coletor
+10035,28/04/2026 18:32,Loja Beira Rio,Guaratingueta,Beira Rio,Confeitaria,Pereciveis,Ovos,Ajuste,7.0,un,0.88,6.16,Moinho Mantiqueira,,Bruno Pires,Regular,4,180,437.84,ERP
+10180,29/01/2026 14:10,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Embalagens,Embalagem para salgado,Entrada,144.0,un,0.45,64.8,Distribuidora Vale Sul,,Carla Mendes,Regular,124,120,552.52,Lancamento Manual
+10199,29/04/2026 14:03,Matriz Centro,Guaratingueta,Centro,Estoque,Confeitaria,Chocolate em po,Consumo Producao,9.18,kg,19.88,182.5,Distribuidora Vale Sul,,Bruno Pires,Regular,69,10,71.91,ERP
+10129,29/04/2026 19:55,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Producao,Embalagens,Embalagem para salgado,Ajuste,11.0,un,0.47,5.17,Atacado Pao Nosso,,Marcos Lima,Regular,214,120,345.15,ERP
+10178,29/05/2026 10:17,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Produtos prontos,Salgado assado,Entrada,143.0,un,2.71,387.53,Embalagens Guara Pack,,Bruno Pires,Vencido,0,30,254.22,Coletor
+10147,29/05/2026 11:51,Matriz Centro,Guaratingueta,Centro,Lanchonete,Produtos prontos,Salgado assado,Perda,41.0,un,2.94,120.54,Embalagens Guara Pack,Erro de producao,Fernanda Rocha,Vencido,0,30,90.24,ERP
+10136,30/04/2026 07:20,Matriz Centro,Guaratingueta,Centro,Estoque,Confeitaria, chocolate em po ,Entrada,44.81,kg,19.81,948.92,Distribuidora Vale Sul,,Bruno Pires,Regular,40,10,90.61,Coletor
+10135,30/04/2026 10:57,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Produtos prontos,Salgado assado,Ajuste,30.0,un,2.73,81.9,Frios Aparecida,,Diego Almeida,Vencido,0,30,80.49,Lancamento Manual
+10237,30/05/2026 06:48,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Bebidas,Cafe em grao,Perda,2.22,kg,25.31,56.19,Laticinios Serra Azul,Validade vencida,Carla Mendes,Regular,4,5,26.25,ERP
+10011,30/05/2026 14:56,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Produtos prontos,Salgado assado,Entrada,106.0,un,2.55,270.3,Cafe da Serra,,ALINE SANTOS,Vencido,0,30,215.41,Coletor
+10250,31/01/2026 08:23,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Insumos secos,Acucar refinado,Entrada,30.85,kg,4.54,140.06,Moinho Mantiqueira,,Marcos Lima,Regular,119,22,110.83,ERP
+10194,31/01/2026 16:45,Matriz Centro,Guaratingueta,Centro,Confeitaria,Confeitaria,Chocolate em po,Consumo Producao,9.52,kg,18.47,175.83,Distribuidora Vale Sul,,Diego Almeida,Regular,52,10,81.09,Planilha Importada
+10004,31/01/2026 17:30,Unidade Pedregulho,Guaratingueta,Pedregulho,Padaria,Produtos prontos,Pao frances,Venda,96.0,un,0.52,46.27,Frios Aparecida,,Aline Santos,Proximo do vencimento,1,150,585.33,ERP
+10158,31/03/2026 07:55,Matriz Centro,Guaratingueta,Centro,Logistica,Pereciveis,Ovos,Transferencia,21.0,un,0.8,16.8,Atacado Pao Nosso,,Aline Santos,Abaixo do minimo,11,180,146.8,Coletor
+10039,31/03/2026 13:02,Matriz Centro,GUARATINGUETA,Centro,Estoque,Bebidas,Cafe coado,Entrada,209.0,un,1.44,300.96,Laticinios Serra Azul,,Diego Almeida,Vencido,0,18,299.69,Coletor
+10042,31/03/2026 16:06,Matriz Centro,Guaratingueta,Centro,Estoque,Embalagens,Embalagem para salgado,Perda,22.0,un,0.46,10.12,,Sobra sem aproveitamento,Marcos Lima,Vencido,0,120,301.73,Planilha Importada
+10137,31/05/2026 14:06,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Confeitaria,Chocolate em po,Transferencia,3.36,kg,17.93,60.24,Embalagens Guara Pack,,Carla Mendes,Regular,56,10,20.14,Lancamento Manual
+10050,31/05/2026 20:07,Unidade Pedregulho,Guaratingueta,Pedregulho,Estoque,Laticinios,Leite integral,Entrada,14.62,l,4.16,60.82,Moinho Mantiqueira,,Marcos Lima,Regular,7,26,111.24,ERP
+10036,04/01/2026 19:47,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Confeitaria,Confeitaria,Chocolate em po,Perda,1.25,kg,17.41,21.76,Cafe da Serra,Validade vencida,Marcos Lima,Proximo do vencimento,3,10,23.11,ERP
+10026,20/03/2026 21:21,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Frios,Presunto cozido,Entrada,25.12,kg,29.43,689.5,Moinho Mantiqueira,,Carla Mendes,Regular,8,7,46.12,ERP
+10067,26/01/2026 20:16,Loja Beira Rio,Guaratingueta,Beira Rio,Producao,Embalagens,Caixa para bolo,Ajuste,14.0,un,1.29,18.06,Embalagens Guara Pack,,Carla Mendes,Regular,106,70,235.44,Lancamento Manual
+10219,21/03/2026 05:32,Unidade Pedregulho,Guaratingueta,Pedregulho,Loja,Produtos prontos,Salgado assado,Venda,116.0,un,2.85,330.6,Frios Aparecida,,Carla Mendes,Vencido,0,30,195.22,ERP
+10245,24/03/2026 12:42,Unidade Vila Paraiba,Guaratingueta,Vila Paraiba,Estoque,Laticinios,Manteiga sem sal,Entrada,33.3,kg,35.24,1173.49,Laticinios Serra Azul,,Carla Mendes,Regular,18,6,53.29,ERP
+10137,31/05/2026 14:06,Unidade Pedregulho,Guaratingueta,Pedregulho,Logistica,Confeitaria,Chocolate em po,Transferencia,3.36,kg,17.93,60.24,Embalagens Guara Pack,,Carla Mendes,Regular,56,10,20.14,Lancamento Manual
+10057,19/04/2026 12:18,Loja Beira Rio,Guaratingueta,Beira Rio,Estoque,Laticinios,Leite integral,Entrada,35.97,l,4.13,148.56, frios aparecida ,,Marcos Lima,Regular,8,26,99.29,Lancamento Manual
+10049,15/03/2026 14:16,Loja Beira Rio,Guaratingueta,Beira Rio,Lanchonete,Frios,Presunto cozido,Consumo Producao,12.22,kg,29.96,366.11,,,Carla Mendes,Regular,5,7,33.9,Coletor
